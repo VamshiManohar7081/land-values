@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/nx/schemas/nx-schema.json",
+  "extends": "nx/presets/npm.json",
+  "namedInputs": {
+    "default": ["{projectRoot}/**/*", "sharedGlobals"],
+    "sharedGlobals": []
+  },
+  "targetDefaults": {
+    "serve": {
+      "cache": false
+    },
+    "build": {
+      "cache": true,
+      "inputs": ["default"]
+    }
+  }
+}
+
+{
+  "$schema": "./node_modules/nx/schemas/nx-schema.json"
+}

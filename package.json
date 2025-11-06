@@ -1,0 +1,14 @@
+{
+  "name": "land-calculator-workspace",
+  "private": true,
+  "version": "0.0.1",
+  "scripts": {
+    "ui": "npm run dev --prefix frontend",
+    "dev": "npm run ui",
+    "build": "npm run build --prefix frontend"
+  },
+  "devDependencies": {
+    "nx": "22.0.2"
+  },
+  "nx": {}
+}
